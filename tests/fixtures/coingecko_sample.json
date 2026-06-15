@@ -1,0 +1,32 @@
+[
+  {
+    "id": "bitcoin", "symbol": "btc", "name": "Bitcoin",
+    "current_price": 67234.21, "market_cap": 1325000000000,
+    "price_change_percentage_24h": 2.45, "total_volume": 32450000000,
+    "last_updated": "2026-06-14T12:00:00Z"
+  },
+  {
+    "id": "ethereum", "symbol": "eth", "name": "Ethereum",
+    "current_price": 3512.88, "market_cap": 422000000000,
+    "price_change_percentage_24h": -1.12, "total_volume": 15400000000,
+    "last_updated": "2026-06-14T12:00:00Z"
+  },
+  {
+    "id": "tether", "symbol": "usdt", "name": "Tether",
+    "current_price": 1.0, "market_cap": 112000000000,
+    "price_change_percentage_24h": 0.01, "total_volume": 45000000000,
+    "last_updated": "2026-06-14T12:00:00Z"
+  },
+  {
+    "id": "solana", "symbol": "sol", "name": "Solana",
+    "current_price": 172.33, "market_cap": 78000000000,
+    "price_change_percentage_24h": 5.6, "total_volume": 3400000000,
+    "last_updated": "2026-06-14T12:00:00Z"
+  },
+  {
+    "id": "ghostcoin", "symbol": "ghost", "name": "GhostCoin",
+    "current_price": null, "market_cap": null,
+    "price_change_percentage_24h": null, "total_volume": null,
+    "last_updated": "2026-06-14T12:00:00Z"
+  }
+]
