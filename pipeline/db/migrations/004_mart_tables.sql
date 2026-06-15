@@ -11,8 +11,8 @@ CREATE TABLE IF NOT EXISTS dim.dim_date (
 
 CREATE TABLE IF NOT EXISTS dim.dim_currency (
     currency_key SERIAL PRIMARY KEY,
-    code VARCHAR(20) NOT NULL UNIQUE,
-    name VARCHAR(100) NOT NULL,
+    code VARCHAR(50) NOT NULL UNIQUE,
+    name VARCHAR(200) NOT NULL,
     currency_type VARCHAR(10) NOT NULL CHECK (currency_type IN ('fiat', 'crypto')),
     symbol VARCHAR(10)
 );

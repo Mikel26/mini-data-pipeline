@@ -36,9 +36,9 @@ Source values used throughout: `source ∈ {'frankfurter', 'coingecko'}`.
 | Column | Type | Notes |
 |---|---|---|
 | `snapshot_date` | DATE | From `last_updated` |
-| `coin_id` | VARCHAR(50) | CoinGecko id, e.g. `bitcoin` |
-| `symbol` | VARCHAR(20) | Uppercased ticker, e.g. `BTC` |
-| `name` | VARCHAR(100) | Display name |
+| `coin_id` | VARCHAR(100) | CoinGecko id, e.g. `bitcoin` |
+| `symbol` | VARCHAR(50) | Uppercased ticker, e.g. `BTC` |
+| `name` | VARCHAR(200) | Display name |
 | `price_usd` | NUMERIC(20,8) | Current price in USD |
 | `market_cap_usd` | NUMERIC(20,2) | Nullable |
 | `volume_24h_usd` | NUMERIC(20,2) | Nullable |
@@ -63,8 +63,8 @@ Rows with a `NULL` price are dropped during transform.
 | Column | Type | Notes |
 |---|---|---|
 | `currency_key` | SERIAL PK | Surrogate id |
-| `code` | VARCHAR(20) UNIQUE | `USD`, `EUR`, `BTC` … |
-| `name` | VARCHAR(100) | Display name |
+| `code` | VARCHAR(50) UNIQUE | `USD`, `EUR`, `BTC` … |
+| `name` | VARCHAR(200) | Display name |
 | `currency_type` | VARCHAR(10) | `'fiat'` or `'crypto'` (CHECK) |
 | `symbol` | VARCHAR(10) | `$`, `€`, `₿` … (nullable) |
 

@@ -10,9 +10,9 @@ CREATE TABLE IF NOT EXISTS stg.fx_rates (
 
 CREATE TABLE IF NOT EXISTS stg.crypto_prices (
     snapshot_date DATE NOT NULL,
-    coin_id VARCHAR(50) NOT NULL,
-    symbol VARCHAR(20) NOT NULL,
-    name VARCHAR(100) NOT NULL,
+    coin_id VARCHAR(100) NOT NULL,
+    symbol VARCHAR(50) NOT NULL,
+    name VARCHAR(200) NOT NULL,
     price_usd NUMERIC(20, 8) NOT NULL,
     market_cap_usd NUMERIC(20, 2),
     volume_24h_usd NUMERIC(20, 2),
