@@ -17,8 +17,8 @@ migrate:
 	uv run python -m pipeline.db.migrate
 
 seed:
-	uv run python scripts/seed_dim_date.py
-	uv run python scripts/seed_dim_currency.py
+	uv run python -m scripts.seed_dim_date
+	uv run python -m scripts.seed_dim_currency
 
 run:
 	uv run python -m pipeline.main
