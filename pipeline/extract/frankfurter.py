@@ -25,9 +25,14 @@ class FrankfurterExtractor(BaseExtractor[dict[str, Any]]):
 
     @with_retry(max_attempts=3)
     def extract(self) -> dict[str, Any]:
-        url = f"{self.base_url}/latest?from={self.base_currency}"
-        log.info("extract.request", source=self.source, url=url)
-        resp = httpx.get(url, timeout=get_settings().http_timeout)
+        url = f"{self.base_url}/latest"
+        log.info("extract.request", source=self.source, url=url, base=self.base_currency)
+        resp = httpx.get(
+            url,
+            params={"base": self.base_currency},
+            timeout=get_settings().http_timeout,
+            follow_redirects=True,
+        )
         resp.raise_for_status()
         data: dict[str, Any] = resp.json()
         log.info("extract.ok", source=self.source, n_rates=len(data.get("rates", {})))

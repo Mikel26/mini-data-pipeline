@@ -69,7 +69,7 @@ for the design rationale (ADRs).
 
 | Source | Endpoint | Data | Auth |
 |---|---|---|---|
-| [Frankfurter](https://www.frankfurter.app/) | `api.frankfurter.app/latest` | FX rates, 30+ fiat currencies | none |
+| [Frankfurter](https://frankfurter.dev/) | `api.frankfurter.dev/v1/latest` | FX rates, 30+ fiat currencies | none |
 | [CoinGecko](https://www.coingecko.com/api) | `api.coingecko.com/api/v3/coins/markets` | Top 100 cryptos by market cap | none |
 
 Both are free, keyless public APIs — no secrets required to run the demo.

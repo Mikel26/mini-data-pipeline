@@ -42,7 +42,12 @@ class CoinGeckoExtractor(BaseExtractor[list[dict[str, Any]]]):
             "sparkline": "false",
         }
         log.info("extract.request", source=self.source, url=url, per_page=self.per_page)
-        resp = httpx.get(url, params=params, timeout=get_settings().http_timeout)
+        resp = httpx.get(
+            url,
+            params=params,
+            timeout=get_settings().http_timeout,
+            follow_redirects=True,
+        )
         resp.raise_for_status()
         data: list[dict[str, Any]] = resp.json()
         log.info("extract.ok", source=self.source, n_coins=len(data))

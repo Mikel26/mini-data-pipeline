@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     dim_date_end: str = "2030-12-31"
 
     # Source APIs
-    frankfurter_base_url: str = "https://api.frankfurter.app"
+    frankfurter_base_url: str = "https://api.frankfurter.dev/v1"
     coingecko_base_url: str = "https://api.coingecko.com/api/v3"
     coingecko_per_page: int = 100
     http_timeout: float = 10.0
