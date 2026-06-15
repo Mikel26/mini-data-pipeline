@@ -1,4 +1,4 @@
-.PHONY: up down logs migrate seed run analytics test lint clean
+.PHONY: up down logs pgadmin migrate seed run analytics test lint clean
 
 up:
 	docker compose up -d
@@ -12,6 +12,10 @@ down:
 
 logs:
 	docker compose logs -f
+
+pgadmin:
+	docker compose --profile tools up -d pgadmin
+	@echo "pgAdmin -> http://localhost:$${PGADMIN_PORT:-5050}  (admin@admin.com / admin)"
 
 migrate:
 	uv run python -m pipeline.db.migrate

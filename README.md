@@ -26,6 +26,10 @@ make analytics  # run the analytics showcase
 Requirements: **Docker + Docker Compose**, [**uv**](https://docs.astral.sh/uv/),
 and **make**. `uv` provisions Python 3.12 and all dependencies automatically.
 
+> **Services & ports.** `make up` starts **PostgreSQL** only (`5432`). pgAdmin is
+> optional — start it with `make pgadmin` (`5050`). If a port is busy, override
+> `POSTGRES_PORT` / `PGADMIN_PORT` in `.env`.
+
 ## 📐 Architecture
 
 ```
